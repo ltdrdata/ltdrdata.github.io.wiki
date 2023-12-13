@@ -1,10 +1,4 @@
-<B>Keywords: groupnode, mask editor, reroute </B>
+<B>Keywords: IPAdapter </B>
 
 Issue News:
-* [groupnode] Nodes starting with 'workflow/' in the missing nodes are groupnodes and are only available in the latest ComfyUI.
-* [groupnode] Starting from ComfyUI-Manager V1.8 and later, it is possible to detect missing nodes within the group node.
-
-
-Feature News:
-* [mask editor] In the latest ComfyUI, the Mask Editor has been updated. You can now use Ctrl-Drag and Ctrl-Wheel for Pan/Zoom functionality.
-* [reroute] In the latest ComfyUI, you can finally connect primitive nodes to reroute nodes.
+* [IPAdapter] The maintainer of 'IPAdapter-ComfyUI' has decided to collaborate on development with the 'ComfyUI IPAdapter plus' repository. Users currently using 'IPAdapter-ComfyUI' are recommended to transition to installing 'ComfyUI IPAdapter plus.' 'IPAdapter-ComfyUI' has been moved to the legacy channel.
