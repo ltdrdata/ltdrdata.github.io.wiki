@@ -1,8 +1,5 @@
-<B>Keywords: IPAdapter, SAG </B>
-
-Issue News:
-* [IPAdapter] The maintainer of 'IPAdapter-ComfyUI' has decided to collaborate on development with the 'ComfyUI IPAdapter plus' repository. Users currently using 'IPAdapter-ComfyUI' are recommended to transition to installing 'ComfyUI IPAdapter plus.' 'IPAdapter-ComfyUI' has been moved to the legacy channel.
-
+<B>Keywords: MeshGraphomer, Hand Refiner </B>
 
 Feature News:
-* [SAG] Now, the 'Self-Attention Guidance' feature is supported in the latest ComfyUI.
+* [MeshGraphomer] The preprocessor of MeshGraphomer, useful for Hand Refiner, has been added to ComfyUI's ControlNet Auxiliary Preprocessors.
+* [Hand Refiner] The "control_sd15_inpaint_depth_hand_fp16.safetensors" controlnet model for Hand Refiner has been added to the model list of the ComfyUI-Manager.
