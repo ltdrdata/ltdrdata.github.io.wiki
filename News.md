@@ -1,10 +1,10 @@
-<B>Keywords: White Screen, Slow Manager, Inpaint Model </B>
+<B>Keywords: Manage Group Node, Control Before Generate </B>
 
 Feature News:
-* [Inpaint Model] If you use the inpaint model with a denoise value below 1.0, you can achieve proper results by utilizing the recently added InpaintModelConditioning in the latest ComfyUI.
+* [Manage Group Node] In the latest ComfyUI, a new feature has been added that allows you to adjust the visibility of each widget in the Group Node. (context menu)
+* [Control Before Generate] In the latest ComfyUI update, the newly added widget value control mode setting allows you to use control_before_generate. (settings)
 
 Issue News:
-* [White Screen] Recently, ComfyUI has been reported not to run properly with a white screen due to conflicts with mixlab. Please update mixlab to the latest version.
-* [Slow Manager] When retrieving the list of custom nodes, the issue with the 'skip update check' not being properly applied, causing significant slowdown, has been resolved in v1.25.1.
+* -
 
 
