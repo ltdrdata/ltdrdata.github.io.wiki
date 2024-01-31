@@ -1,9 +1,9 @@
-<B>Keywords: PhotoMaker </B>
+<B>Keywords: Node Search </B>
 
 Feature News:
-* [PhotoMaker] Built-in nodes supporting PhotoMaker have been added to ComfyUI. (_for_testing/photomaker)
+* [Node Search] In the latest version of ComfyUI, node title search is supported, and the length of the search box has been updated to be variable, preventing it from overflowing the screen.
 
 Issue News:
-* -
+* 
 
 
