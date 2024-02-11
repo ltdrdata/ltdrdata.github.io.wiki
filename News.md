@@ -5,6 +5,6 @@ Feature News:
 * [InstantID] "ComfyUI InstantID (native support)" custom nodes have been added, implemented to ensure that InstantID properly supports ComfyUI.
 
 Issue News:
-* 
+* 　
 
 
