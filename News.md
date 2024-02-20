@@ -1,4 +1,4 @@
-<B>Keywords: Stable Cascade </B>
+<B>Keywords: checkpoint, img2img, Stable Cascade </B>
 
 Feature News:
 * [checkpoint] Support for loading Stable Cascade’s checkpoint has been updated in ComfyUI. 'stage_b' should use CheckpointLoaderSimple and 'stage_c' should use unCLIPCheckpointeLoader.
