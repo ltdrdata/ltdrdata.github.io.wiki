@@ -1,11 +1,9 @@
-<B>Keywords: SDXL-Lightning, SC checkpoint, SC img2img </B>
+<B>Keywords: Differential Diffusion, default_image_only_indicator </B>
 
 Feature News:
-* [SDXL-Lightning] Support for SDXL-Lightning has been updated in ComfyUI
-* [SC checkpoint] Support for loading Stable Cascade’s checkpoint has been updated in ComfyUI. 'stage_b' should use CheckpointLoaderSimple and 'stage_c' should use unCLIPCheckpointeLoader.
-* [SC img2img] Support for loading effnet_encoder for Stable Cascade’s img2img has been updated in ComfyUI
+* [Differential Diffusion] Recent ComfyUI supports Differential Diffusion.
 
 Issue News:
-* 　
+* [default_image_only_indicator] In the latest ComfyUI, there's an error called "default_image_only_indicator" due to compatibility issues with the FreeU_Advanced custom node.
 
 
