@@ -1,6 +1,7 @@
-<B>Keywords: SDXS, IPAdapter </B>
+<B>Keywords: IP2P, SDXS, IPAdapter </B>
 
 Feature News:
+* [IP2P] Updated ComfyUI supports model loading for instruct-pix2pix. (SD1, SDXL)
 * [SDXS] Updated ComfyUI supports 'SDXS: Real-Time One-Step Latent Diffusion Models with Image Conditions'
 
 Issue News:
