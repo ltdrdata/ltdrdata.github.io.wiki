@@ -1,9 +1,8 @@
-<B>Keywords: IP2P, SDXS, IPAdapter </B>
+<B>Keywords: Compatiblity, IP2P </B>
+
+Issue News:
+* [Compatibility] Due to the recent ComfyUI update, compatibility with some custom nodes has been broken. If you are using the latest ComfyUI, please update the 'Impact Pack' as well.
 
 Feature News:
 * [IP2P] Updated ComfyUI supports model loading for InstructPix2Pix. (SD1, SDXL)
-* [SDXS] Updated ComfyUI supports 'SDXS: Real-Time One-Step Latent Diffusion Models with Image Conditions'
-
-Issue News:
-* [IPAdapter] The updated 'ComfyUI IPAdapter Plus' custom node has undergone significant structural changes, rendering it incompatible with existing workflows.
 
