@@ -1,11 +1,9 @@
-<B>Keywords: AYS, model multiplier</B>
-
-Feature News:
-* [AYS] ComfyUI's Align Your Steps Scheduler now includes a denoise parameter.
-* [model multiplier] A multiplier node that can be applied to UNet and CLIP models has been added to ComfyUI.
+<B>Keywords: ComfyUI-MarasIT-Nodes </B>
 
 Issue News:
+* [ComfyUI-MarasIT-Nodes] ComfyUI-MarasIT-Nodes has been changed to ComfyUI_MaraScott_Nodes. If you have previously installed ComfyUI-MarasIT-Nodes, please reinstall it.
+
+
+Feature News:
 * -
-
-
 
