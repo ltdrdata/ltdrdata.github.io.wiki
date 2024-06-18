@@ -1,13 +1,14 @@
-<B>Keywords: TAESD3, torchaudio, SD3</B>
+<B>Keywords: comfyorg, TAESD3</B>
 
+Special News:
+* [comfyorg] https://www.comfy.org/ is announced.
+* The next chapter for ComfyUI - https://blog.comfyui.ca/comfyui/update/2024/06/18/Next-Chapter.html
 
 Feature News:
 * [TAESD3] TAESD3 support has been added.
 
 Issue News:
-* [torchaudio] In the latest ComfyUI, if you encounter a torchaudio error, please reinstall torch.
-* [SD3] Using some outdated safetensors or torch packages may cause errors when using the SD3 model.
-https://github.com/comfyanonymous/ComfyUI/issues/3693
+* -
 
 
 
