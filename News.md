@@ -1,4 +1,7 @@
-<B>Keywords: Comfy Org, TAESD3</B>
+<B>Keywords: numpy, Comfy Org, TAESD3</B>
+
+Issue News:
+* [numpy] There are compatibility issues with the latest numpy 2.0 version. Installing numpy<2 will resolve the problem.
 
 Special News:
 * [Comfy Org] https://www.comfy.org/ has been announced.
@@ -7,8 +10,6 @@ Special News:
 Feature News:
 * [TAESD3] TAESD3 support has been added.
 
-Issue News:
-* -
 
 
 
