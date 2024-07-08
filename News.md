@@ -1,7 +1,7 @@
-<B>Keywords: SAMLoader, SD3 ControlNet, Stable Audio</B>
+<B>Keywords: SAMLoader#2, SD3 ControlNet, Stable Audio</B>
 
 Issue News:
-* [SAMLoader] Currently, since the 'SAMLoader' node in 'ComfyUI-Impact-Pack' and 'ComfyUI-YOLO' conflicts, the SAM functionality does not work properly when both nodes are installed simultaneously.
+* [SAMLoader#2] The issue where the SAMLoader of the comfyUI-YOLO node conflicted with ComfyUI-Impact-Pack has been patched. Please update ComfyUI-YOLO to the latest version.
 
 Feature News:
 * [SD3 ControlNet] ComfyUI supports ControlNet for SD3. You can download SD3 ControlNet model via ComfyUI-Manager.
