@@ -1,7 +1,7 @@
 <B>Keywords: Hunyuan-DiT, security policy #2, security policy</B>
 
 Feature News:
-* [Hunyuan-DiT] Support for the Hunyuan-DiT model has been added to ComfyUI. 
+* [Hunyuan-DiT] Support for the Hunyuan-DiT checkpoint and LoRA model has been added to ComfyUI. 
 
 Issue News:
 * [security policy #2] Downloads of models in the list are allowed under the 'normal' security level. (ComfyUI-Manager V2.48.1+)
