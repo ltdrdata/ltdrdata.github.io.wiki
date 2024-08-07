@@ -1,5 +1,9 @@
 <B>Keywords: FLUX LORA, Impact Pack</B>
 
+Announcement:
+* August 2024: Flux Support, New Frontend, For Loops, and more!
+  - https://blog.comfy.org/august-2024-flux-support-new-frontend-for-loops-and-more/
+
 Feature News:
 * [FLUX LORA] Support for FLUX.1 LoRA trained with SimpleTuner has been added.
 
