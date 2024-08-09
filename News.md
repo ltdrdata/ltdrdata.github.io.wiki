@@ -1,10 +1,11 @@
-<B>Keywords: Bundled LoRA</B>
+<B>Keywords: Hunyuan-DiT CNet,  Bundled LoRA</B>
 
 Announcement: (IMPORTANT!!)
 * August 2024: Flux Support, New Frontend, For Loops, and more!
   - https://blog.comfy.org/august-2024-flux-support-new-frontend-for-loops-and-more/
 
 Feature News:
+* [Hunyuan-DiT CNet] Support for Hunyuan-DiT ControlNet has been added.
 * [Bundled LoRA] Support for Bundled LoRA has been added.
 
 Issue News:
