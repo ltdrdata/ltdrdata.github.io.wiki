@@ -1,4 +1,4 @@
-<B>Keywords: FLUX ControlNet</B>
+<B>Keywords: TAEF1</B>
 
 BIG UPDATE: (IMPORTANT!! BREAKING CHANGE!!)
 * August 2024: Flux Support, New Frontend, For Loops, and more!
@@ -6,8 +6,8 @@ BIG UPDATE: (IMPORTANT!! BREAKING CHANGE!!)
 * Developer guide for this update: https://docs.comfy.org/essentials/execution_model_inversion_guide
 
 Feature News:
-* [FLUX ControlNet] Support for FLUX ControlNEt has been added.
-(If there are LoRAs that are not working, try updating ComfyUI.)
+* [TAEF1] Support for TAEF1(TAE for FLUX.1) has been added.
+(You can download TAEF1 models in 'Model Manager')
 
 Issue News:
 * -
