@@ -2,6 +2,7 @@
 
 Feature/Update News:
 * [--fast] A '--fast' option has been added that can boost performance for 'float8_e4m3fn' on 'RTX 4000' or 'ADA' GPUs.
+  (A recent version of torch is required.)
 * [FLUX LyCORIS] Support for LyCORIS trained with SimpleTuner has been added.
 * [--reserve-vram] An option has been added to limit ComfyUI from using all available VRAM. Use this option to prevent image generation from becoming extremely slow due to shared VRAM issues, or if you want to run other GPU tasks simultaneously with ComfyUI.
 * [dpmpp_2s_ancestral] Now 'dpmpp_2s_ancestral' can be used with Rectified Flow (FLUX.1, SD3 and AuraFlow).
