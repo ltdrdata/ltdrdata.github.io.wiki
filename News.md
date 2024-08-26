@@ -6,7 +6,7 @@ ComfyUI v0.1.x Release: Devil In the Details
 
 Malware Alert!!
 * [malware] Currently, malware spam is being posted in the issues and discussions of various GitHub repositories.
-Do not download files from links containing the message ◆ In the installer menu, select "gcc." ◆
+Do not download files from links containing the message 【 In the installer menu, select "gcc." 】
 
 Issue News:
 * [RAM] The issue of rapidly increasing memory usage due to models not being properly released from memory has been fixed.
