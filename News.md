@@ -1,4 +1,4 @@
-<B>Keywords: v0.2.0</B>
+<B>Keywords: v0.2.1</B>
 
 ComfyUI v0.2.1 Release
 * https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.2.1
