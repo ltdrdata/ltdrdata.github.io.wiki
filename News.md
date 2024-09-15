@@ -1,4 +1,4 @@
-<B>Keywords:Long CLIP, FLUX inpaint, TorchCompileModel, v0.2.2</B>
+<B>Keywords:Long CLIP, FLUX Inpaint CNet, TorchCompileModel, v0.2.2</B>
 
 ComfyUI v0.2.2 Release
 * https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.2.2
@@ -8,7 +8,7 @@ ComfyUI v0.2.2 Release
 
 Feature/Update News:
 * [Long CLIP] Long CLIP L support for SDXL, SD3 and Flux. (NOTE: Use the CLIPLoader)
-* [FLUX inpaint] Support AliMama SD3 and Flux inpaint controlnets.
+* [FLUX Inpaint CNet] Support AliMama SD3 and Flux inpaint controlnets.
 * [TorchCompileModel] A 'TorchCompileModel' node has been added that can improve performance. When the model or resolution is changed, a one-time, very long preparation time in KSampler is required.
 
 Issue News:
