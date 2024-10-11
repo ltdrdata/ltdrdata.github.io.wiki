@@ -1,15 +1,18 @@
-<B>Keywords:lycoris, badge, dpmpp_2m_cfg_pp, v0.2.2</B>
+<B>Keywords:v0.2.3</B>
 
-ComfyUI v0.2.2 Release
-* https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.2.2
-* Mistoline Flux controlnet support
-* pytorch 2.4.1+cu124 (portable)
-* Make live preview size a configurable launch argument (--preview-size)
+ComfyUI v0.2.3 Release
+* https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.2.3
+* torch.compile node (TorchCompileModel)
+* Add an optional VAE input to the ControlNetApplyAdvanced node and deprecate the other controlnet nodes.
+* Support AliMama SD3 and Flux inpaint controlnets (ControlNetInpaintingAliMamaApply).
+* Add CFG++ to DPM++ 2S Ancestral
+* add laplace scheduler
+* Add dpmpp_2m_cfg_pp sampler
+* Add a LoraSave node to save a lora from a ModelMergeSubtract and/or CLIPMergeSubtract output.
+* ...and bunch of updates...
 
 Feature/Update News:
-* [lycoris] simpletuner lycoris format for SD unet has been added.
-* [badge] The new frontend of ComfyUI now provides its own badge functionality. The badge feature previously offered by ComfyUI-Manager has been removed.
-* [dpmpp_2m_cfg_pp] New sampler 'dpmpp_2m_cfg_pp' is added.
+* -
 
 Issue News:
 * -
