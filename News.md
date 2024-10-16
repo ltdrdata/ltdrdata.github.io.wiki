@@ -1,4 +1,4 @@
-<B>Keywords:v0.2.3</B>
+<B>Keywords:latent operation, v0.2.3</B>
 
 ComfyUI v0.2.3 Release
 * https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.2.3
@@ -12,7 +12,7 @@ ComfyUI v0.2.3 Release
 * ...and bunch of updates...
 
 Feature/Update News:
-* -
+* [latent operation] LatentApplyOperation, LatentApplyOperationCFG, and LatentOperationTonemapReinhard nodes have been added.
 
 Issue News:
 * -
