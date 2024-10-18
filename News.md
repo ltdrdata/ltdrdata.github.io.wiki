@@ -1,4 +1,4 @@
-<B>Keywords:latent operation, v0.2.3</B>
+<B>Keywords:ComfyUI V1 (test), latent operation, v0.2.3</B>
 
 ComfyUI v0.2.3 Release
 * https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.2.3
@@ -12,6 +12,8 @@ ComfyUI v0.2.3 Release
 * ...and bunch of updates...
 
 Feature/Update News:
+* [ComfyUI V1 (test)] A test version of ComfyUI V1 (Electron) has been released. https://drip-art.notion.site/V1-Electron-User-Testing-Guide-1146d73d365080a49058e8d629772f0a
+  * As it is a test version, it may not be stable, so please be cautious.
 * [latent operation] LatentApplyOperation, LatentApplyOperationCFG, and LatentOperationTonemapReinhard nodes have been added.
 
 Issue News:
