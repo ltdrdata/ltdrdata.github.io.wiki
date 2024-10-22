@@ -1,4 +1,4 @@
-<B>Keywords:scaled fp8, ComfyUI V1 (test), latent operation, v0.2.3</B>
+<B>Keywords: ComfyUI V1 (Closed Beta), scaled fp8, latent operation, v0.2.3</B>
 
 ComfyUI v0.2.3 Release
 * https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.2.3
@@ -12,10 +12,10 @@ ComfyUI v0.2.3 Release
 * ...and bunch of updates...
 
 Feature/Update News:
-* [scaled fp8] Support for scaled fp8 diffusion model has been added. (It shows better results compared to the existing fp8.)
-  https://huggingface.co/comfyanonymous/flux_dev_scaled_fp8_test/tree/main  
-* [ComfyUI V1 (test)] A test version of ComfyUI V1 (Electron) has been released. https://drip-art.notion.site/V1-Electron-User-Testing-Guide-1146d73d365080a49058e8d629772f0a
+* [ComfyUI V1 (Closed Beta)] Introducing ComfyUI V1, a packaged desktop application. https://blog.comfy.org/comfyui-v1-release/
   * As it is a test version, it may not be stable, so please be cautious.
+* [scaled fp8] Support for scaled fp8 diffusion model has been added. (It shows better results compared to the existing fp8.)
+  https://huggingface.co/comfyanonymous/flux_dev_scaled_fp8_test/tree/main
 * [latent operation] LatentApplyOperation, LatentApplyOperationCFG, and LatentOperationTonemapReinhard nodes have been added.
 
 Issue News:
