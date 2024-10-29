@@ -1,6 +1,6 @@
 <B>Keywords: v0.2.5, SLG, ComfyUI V1 (Closed Beta)</B>
 
-v0.2.5 is Released
+v0.2.5 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.2.5)
 * SD3.5 Medium.
 * WIP Mochi support https://github.com/comfyanonymous/ComfyUI/commit/5cbb01bc2f7d4ad27e74c777771f58d468e16649
 * Update web content to release v1.3.21 by @huchenlei in https://github.com/comfyanonymous/ComfyUI/pull/5351
