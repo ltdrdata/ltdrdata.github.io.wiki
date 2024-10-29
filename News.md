@@ -1,13 +1,19 @@
-<B>Keywords: SLG, mochi, euler_ancestral, SD3 LyCORIS, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: v0.2.5, SLG, ComfyUI V1 (Closed Beta)</B>
+
+v0.2.5 is Released
+* SD3.5 Medium.
+* WIP Mochi support https://github.com/comfyanonymous/ComfyUI/commit/5cbb01bc2f7d4ad27e74c777771f58d468e16649
+* Update web content to release v1.3.21 by @huchenlei in https://github.com/comfyanonymous/ComfyUI/pull/5351
+* Euler Ancestral now works on Flow models https://github.com/comfyanonymous/ComfyUI/commit/d605677b33f165d9890e2c05ed5553e2734e9934
+* remove attention abstraction in mmdit by @contentis in https://github.com/comfyanonymous/ComfyUI/pull/5324
+* support SimpleTuner lycoris lora for SD3 by @PsychoLogicAu in https://github.com/comfyanonymous/ComfyUI/pull/5340
+* Revert download to .tmp in frontend_management by @huchenlei in https://github.com/comfyanonymous/ComfyUI/pull/5369
 
 ComfyUI V1 (Closed Beta):
 * Introducing ComfyUI V1, a packaged desktop application. https://blog.comfy.org/comfyui-v1-release/
 
 Feature/Update News:
 * [SLG] ComfyUI adds a SkipLayerGuidanceSD3 node.
-* [mochi] ComfyUI adds support for Basic Genmo Mochi video model.
-* [euler_ancestral] 'euler_ancestral' sampler can be used for flow models (FLUX, SD3, AuraFlow).
-* [SD3 Lycoris] ComfyUI adds support for SD3 LyCORIS.
 
 Issue News:
 * -
