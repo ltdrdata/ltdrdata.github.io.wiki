@@ -1,19 +1,12 @@
-<B>Keywords: v0.2.5, SLG, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: v0.2.6, clipseg, ComfyUI V1 (Closed Beta)</B>
 
-v0.2.5 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.2.5)
-* SD3.5 Medium.
-* WIP Mochi support https://github.com/comfyanonymous/ComfyUI/commit/5cbb01bc2f7d4ad27e74c777771f58d468e16649
-* Update web content to release v1.3.21 by @huchenlei in https://github.com/comfyanonymous/ComfyUI/pull/5351
-* Euler Ancestral now works on Flow models https://github.com/comfyanonymous/ComfyUI/commit/d605677b33f165d9890e2c05ed5553e2734e9934
-* remove attention abstraction in mmdit by @contentis in https://github.com/comfyanonymous/ComfyUI/pull/5324
-* support SimpleTuner lycoris lora for SD3 by @PsychoLogicAu in https://github.com/comfyanonymous/ComfyUI/pull/5340
-* Revert download to .tmp in frontend_management by @huchenlei in https://github.com/comfyanonymous/ComfyUI/pull/5369
+v0.2.6 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.2.6)
+* SLG first implementation for SD3.5 by @Dango233 in https://github.com/comfyanonymous/ComfyUI/pull/5404
+* Update web content to release v1.3.26 by @huchenlei in https://github.com/comfyanonymous/ComfyUI/pull/5413
 
 ComfyUI V1 (Closed Beta):
 * Introducing ComfyUI V1, a packaged desktop application. https://blog.comfy.org/comfyui-v1-release/
 
-Feature/Update News:
-* [SLG] ComfyUI adds a SkipLayerGuidanceSD3 node.
-
 Issue News:
-* -
+* [clipseg] There is an issue where clipseg doesn't work with 'transformers==4.46.0'. Please downgrade to 'transformers==4.45.0' to use it.
+https://github.com/huggingface/transformers/issues/34415
