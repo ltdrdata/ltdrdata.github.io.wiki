@@ -1,4 +1,7 @@
-<B>Keywords: clip folder, v0.2.6, clipseg, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: New UI, clip folder, v0.2.6, clipseg, ComfyUI V1 (Closed Beta)</B>
+
+ANNOUNCEMENT
+* Making New UI the default option on 2024-11-15. https://github.com/comfyanonymous/ComfyUI/issues/5395
 
 v0.2.6 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.2.6)
 * SLG first implementation for SD3.5 by @Dango233 in https://github.com/comfyanonymous/ComfyUI/pull/5404
