@@ -1,4 +1,8 @@
-<B>Keywords: v0.3.0, SkipLayerGuidanceDiT, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: FLUX Tools, v0.3.0, SkipLayerGuidanceDiT, ComfyUI V1 (Closed Beta)</B>
+
+Features/Updates News:
+* [FLUX Variants] Day 1 support for FLUX Tools https://blog.comfy.org/day-1-support-for-flux-tools-in-comfyui/ 
+* [SkipLayerGuidanceDiT] SkipLayerGuidanceDiT node is added.
 
 v0.3.0 is Released (https://blog.comfy.org/comfyui-v0-3-0-release/)
 * New Native Reroute System
@@ -9,12 +13,8 @@ v0.3.0 is Released (https://blog.comfy.org/comfyui-v0-3-0-release/)
 * 🎨 New UI Now Default
 * 🎬 See It In Action
 
-Features/Updates News:
-* [SkipLayerGuidanceDiT] SkipLayerGuidanceDiT node is added.
-
 Issue News:
-* [security] A vulnerability has been discovered in "comfyui_bmad_nodes" and it is currently not being maintained. Please be cautious. The custom node has been temporarily moved to the 'dev' channel.
-
+* -
 
 ComfyUI V1 (Closed Beta):
 * Introducing ComfyUI V1, a packaged desktop application. https://blog.comfy.org/comfyui-v1-release/
