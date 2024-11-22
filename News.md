@@ -2,6 +2,7 @@
 
 Features/Updates News:
 * [LTX-Video] Day 1 support for Lightstick LTX-Video. https://github.com/Lightricks/ComfyUI-LTXVideo
+  (Update ComfyUI to latest version)
 * [FLUX Tools] Day 1 support for FLUX Tools https://blog.comfy.org/day-1-support-for-flux-tools-in-comfyui/ 
 * [SkipLayerGuidanceDiT] SkipLayerGuidanceDiT node is added.
 
