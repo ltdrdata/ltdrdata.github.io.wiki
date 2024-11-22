@@ -1,13 +1,13 @@
-<B>Keywords: LTX-Video, FLUX Tools, v0.3.1, SkipLayerGuidanceDiT, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: v0.3.2, LTX-Video, FLUX Tools, ComfyUI V1 (Closed Beta)</B>
+
+v0.3.1-v0.3.2 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.2)
+* Support LTX-Video model
+* Support new "Flux Tools" models
 
 Features/Updates News:
 * [LTX-Video] Day 1 support for Lightstick LTX-Video. https://blog.comfy.org/ltxv-day-1-comfyui/
   (EmptyLTXVLatentVideo, LTXVImgToVideo, ModelSamplingLTXV, LTXVConditioning, LTXVScheduler is added to ComfyUI core.)
 * [FLUX Tools] Day 1 support for FLUX Tools https://blog.comfy.org/day-1-support-for-flux-tools-in-comfyui/ 
-* [SkipLayerGuidanceDiT] SkipLayerGuidanceDiT node is added.
-
-v0.3.1 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.1)
-* Support new "Flux Tools" models
 
 Issue News:
 * -
