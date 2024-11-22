@@ -1,6 +1,7 @@
-<B>Keywords: FLUX Tools, v0.3.1, SkipLayerGuidanceDiT, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: LTX-Video, FLUX Tools, v0.3.1, SkipLayerGuidanceDiT, ComfyUI V1 (Closed Beta)</B>
 
 Features/Updates News:
+* [LTX-Video] Day 1 support for Lightstick LTX-Video. https://github.com/Lightricks/ComfyUI-LTXVideo
 * [FLUX Tools] Day 1 support for FLUX Tools https://blog.comfy.org/day-1-support-for-flux-tools-in-comfyui/ 
 * [SkipLayerGuidanceDiT] SkipLayerGuidanceDiT node is added.
 
