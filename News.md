@@ -1,6 +1,9 @@
-<B>Keywords: v0.3.2, LTX-Video, FLUX Tools, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: v0.3.4, LTX-Video, FLUX Tools, ComfyUI V1 (Closed Beta)</B>
 
-v0.3.1-v0.3.2 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.2)
+v0.3.1-v0.3.4 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.4)
+* Fix Tiled VAE decoding on LTX-Video
+* Fix some lowvram mode issues with LTX-Video
+* Fix issues with the lowvram system.
 * Support LTX-Video model
 * Support new "Flux Tools" models
 
