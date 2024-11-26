@@ -1,4 +1,4 @@
-<B>Keywords: v0.3.4, LTX-Video, FLUX Tools, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: mochi lora, v0.3.4, LTX-Video, FLUX Tools, ComfyUI V1 (Closed Beta)</B>
 
 v0.3.1-v0.3.4 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.4)
 * Fix Tiled VAE decoding on LTX-Video
@@ -8,6 +8,7 @@ v0.3.1-v0.3.4 is Released (https://github.com/comfyanonymous/ComfyUI/releases/ta
 * Support new "Flux Tools" models
 
 Features/Updates News:
+* [mochi lora] Support for the official mochi lora format.
 * [LTX-Video] Day 1 support for Lightstick LTX-Video. https://blog.comfy.org/ltxv-day-1-comfyui/
   (EmptyLTXVLatentVideo, LTXVImgToVideo, ModelSamplingLTXV, LTXVConditioning, LTXVScheduler is added to ComfyUI core.)
 * [FLUX Tools] Day 1 support for FLUX Tools https://blog.comfy.org/day-1-support-for-flux-tools-in-comfyui/ 
