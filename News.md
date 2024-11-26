@@ -1,4 +1,4 @@
-<B>Keywords: mochi lora, v0.3.4, LTX-Video, FLUX Tools, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: SD3.5 CNet, mochi lora, v0.3.4, LTX-Video, FLUX Tools, ComfyUI V1 (Closed Beta)</B>
 
 v0.3.1-v0.3.4 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.4)
 * Fix Tiled VAE decoding on LTX-Video
@@ -8,6 +8,7 @@ v0.3.1-v0.3.4 is Released (https://github.com/comfyanonymous/ComfyUI/releases/ta
 * Support new "Flux Tools" models
 
 Features/Updates News:
+* [SD3.5 CNet] Support for Stable Diffusion 3.5 Large ControlNet models by Stability AI: Blur, Canny, and Depth https://blog.comfy.org/sd3-5-large-controlnet/
 * [mochi lora] Support for the official mochi lora format.
 * [LTX-Video] Day 1 support for Lightstick LTX-Video. https://blog.comfy.org/ltxv-day-1-comfyui/
   (EmptyLTXVLatentVideo, LTXVImgToVideo, ModelSamplingLTXV, LTXVConditioning, LTXVScheduler is added to ComfyUI core.)
