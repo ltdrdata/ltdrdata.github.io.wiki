@@ -1,4 +1,9 @@
-<B>Keywords: LTXV Preview, ModelMergeLTXV, v0.3.5, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: KLingAI, LTXV Preview, ModelMergeLTXV, v0.3.5, ComfyUI V1 (Closed Beta)</B>
+
+Features/Updates News:
+* [KLingAI] Official KLingAI API custom node is added. https://github.com/KwaiVGI/ComfyUI-KLingAI-API
+* [LTXV Preview] Added LTXV Fast Preview feature.
+* [ModelMergeLTXV] ModelMergeLTXV node is added.
 
 v0.3.5 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.5)
 * SD3.5 Controlnet support
@@ -8,10 +13,6 @@ v0.3.5 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.
 * Some memory fixes with the lowvram system.
 * Change EmptyLTXVLatentVideo minimum length from 9 to 1 by @spacepxl in https://github.com/comfyanonymous/ComfyUI/pull/5750
 * add better styling to README.md by @40476 in https://github.com/comfyanonymous/ComfyUI/pull/5707
-
-Features/Updates News:
-* [LTXV Preview] Added LTXV Fast Preview feature.
-* [ModelMergeLTXV] ModelMergeLTXV node is added.
 
 Issue News:
 * -
