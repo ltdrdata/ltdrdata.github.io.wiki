@@ -1,9 +1,8 @@
-<B>Keywords: KLingAI, LTXV Preview, ModelMergeLTXV, v0.3.5, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: dpm_2_ancestral, KLingAI, 0.3.5, ComfyUI V1 (Closed Beta)</B>
 
 Features/Updates News:
+* [dpm_2_ancestral] The 'dpm_2_ancestral' sampler is now available for use with rectified flow models (FLUX, SD3, AuraFlow, ...).
 * [KLingAI] Official KLingAI API custom node is added. https://github.com/KwaiVGI/ComfyUI-KLingAI-API
-* [LTXV Preview] Added LTXV Fast Preview feature.
-* [ModelMergeLTXV] ModelMergeLTXV node is added.
 
 v0.3.5 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.5)
 * SD3.5 Controlnet support
