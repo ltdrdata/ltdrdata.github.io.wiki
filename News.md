@@ -1,17 +1,18 @@
-<B>Keywords: dpm_2_ancestral, KLingAI, 0.3.5, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: 0.3.6, ComfyUI V1 (Closed Beta)</B>
+
+v0.3.6 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.6)
+* fast previews for LTXV
+* Cropping can now be disabled in CLIPVisionEncode node to work around flux redux not working well on non square images.
+* Add a basic multiply strength mode to the style model apply node as a rudimentary way to control the strength of flux redux.
+* dpm_2_ancestral sampler now works on flow models (Flux, SD3.5, mochi, ltxv, etc...)
+fix multi add makedirs error by @lyksdu in #5786
+Remove internal model download endpoint by @huchenlei in #5432
+* Update web content to release v1.4.13 by @huchenlei in #5807
+* fix: backward compatibility patch for InpaintModelConditioning.encode by @ltdrdata in #5825
+
 
 Features/Updates News:
-* [dpm_2_ancestral] The 'dpm_2_ancestral' sampler is now available for use with rectified flow models (FLUX, SD3, AuraFlow, ...).
-* [KLingAI] Official KLingAI API custom node is added. https://github.com/KwaiVGI/ComfyUI-KLingAI-API
-
-v0.3.5 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.5)
-* SD3.5 Controlnet support
-* Fix issue with Flux inpaint model not working on some GPUs.
-* Support official mochi loras.
-* Skip layer guidance now works on LTX-Video and all other DiT models supported by ComfyUI.
-* Some memory fixes with the lowvram system.
-* Change EmptyLTXVLatentVideo minimum length from 9 to 1 by @spacepxl in https://github.com/comfyanonymous/ComfyUI/pull/5750
-* add better styling to README.md by @40476 in https://github.com/comfyanonymous/ComfyUI/pull/5707
+* -
 
 Issue News:
 * -
