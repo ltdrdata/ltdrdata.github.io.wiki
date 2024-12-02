@@ -1,4 +1,4 @@
-<B>Keywords: 0.3.6, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: v0.3.6, ComfyUI V1 (Closed Beta)</B>
 
 v0.3.6 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.6)
 * fast previews for LTXV
