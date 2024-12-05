@@ -1,4 +1,7 @@
-<B>Keywords: v0.3.6, ComfyUI V1 (Closed Beta)</B>
+<B>Keywords: security, v0.3.6, ComfyUI V1 (Closed Beta)</B>
+
+Issue News:
+* [security] The specific version (8.3.41) of the ultralytics package, commonly used in 'Impact Pack' and many YOLO-related custom nodes, has been found to be compromised and has been removed from PyPi. Users with this version of ultralytics installed are advised to check and remove it immediately. https://github.com/ltdrdata/ComfyUI-Impact-Pack/issues/843
 
 v0.3.6 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.6)
 * fast previews for LTXV
@@ -14,8 +17,6 @@ Remove internal model download endpoint by @huchenlei in #5432
 Features/Updates News:
 * -
 
-Issue News:
-* -
 
 ComfyUI V1 (Closed Beta):
 * Introducing ComfyUI V1, a packaged desktop application. https://blog.comfy.org/comfyui-v1-release/
