@@ -1,7 +1,7 @@
 <B>Keywords: security, Impact Pack v8.0, v0.3.7, ComfyUI V1 (Closed Beta)</B>
 
 Issue News:
-* [security] The security patch for ComfyUI-Manager has been released. Please update to the latest version.
+* [security] The security patch for ComfyUI-Manager has been released. Please update to the latest version (v2.55.5).
 * [Impact Pack v8.0] Starting from "Impact Pack V8.0", the "Impact Subpack" is no longer installed automatically. Therefore, to use the "UltralyticsDetectorProvider", installing the "ComfyUI Impact Subpack" separately through ComfyUI-Manager is required.
 * [security] The specific version (8.3.41 to 8.3.42) of the ultralytics package, commonly used in 'Impact Pack' and many YOLO-related custom nodes, has been found to be compromised and has been removed from PyPi. Users with this version of ultralytics installed are advised to check and remove it immediately. https://blog.comfy.org/comfyui-statement-on-the-ultralytics-crypto-miner-situation/
 
