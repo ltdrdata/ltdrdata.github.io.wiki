@@ -13,7 +13,7 @@ v0.3.10 is Released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3
 * VAE calculations are now done in bf16 by default on Mac for lower memory usage.
 
 Issue News:
-* [xformers] There is a compatibility issue occurring with xformers 0.0.29+. https://github.com/comfyanonymous/ComfyUI/issues/6106
+* [xformers] There is a compatibility issue occurring with xformers 0.0.29. https://github.com/comfyanonymous/ComfyUI/issues/6106
 
 
 Features/Updates News:
