@@ -1,4 +1,7 @@
-<B>Keywords: v0.3.18, Wan, improved workflow </B>
+<B>Keywords: new front, v0.3.18, Wan, improved workflow </B>
+
+Announcement: https://github.com/comfyanonymous/ComfyUI/issues/7025
+* The front-end distribution method has changed to dependency installation via PyPI.
 
 ComfyUI v0.3.18 is released
 (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.18)
