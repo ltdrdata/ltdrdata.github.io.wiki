@@ -8,7 +8,7 @@ ComfyUI v0.3.20 is released
 * Support LTXV 0.9.5
 
 Features/Updates News:
-* [LTXV 0.9.5] ComfyUI 0.3.20 is supporting LTXV 0.9.5!
+* [LTXV 0.9.5] LTX-Video 0.9.5 Day-1 Support in ComfyUI! https://blog.comfy.org/p/ltx-video-095-day-1-support-in-comfyui
 * [Wan] Wan2.1 Video Model Native Support in ComfyUI! https://blog.comfy.org/p/wan21-video-model-native-support
 
 Issue News:
