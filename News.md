@@ -1,6 +1,6 @@
 <B>Keywords: v0.3.23, Hunyuan I2V, LTXV 0.9.5, new front </B>
 
-ComfyUI v0.3.22 is released
+ComfyUI v0.3.23 is released
 (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.23)
 * [v0.3.23] Support HunyuanVideo Image to Video model. 
 * [v0.3.20] Support LTXV 0.9.5
