@@ -1,9 +1,12 @@
-<B>Keywords: v0.3.23, Hunyuan I2V, LTXV 0.9.5, new front </B>
+<B>Keywords: v0.3.25, Hunyuan I2V, LTXV 0.9.5, new front </B>
 
-ComfyUI v0.3.23 is released
-(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.23)
-* [v0.3.23] Support HunyuanVideo Image to Video model. 
-* [v0.3.20] Support LTXV 0.9.5
+ComfyUI v0.3.25 is released
+(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.25)
+* Support "fixed" HunyuanVideo i2v model (actually a model with a different architecture from the original released version).
+* Use fp16 as the default compute dtype for the WAN 2.1 models.
+* Support fp8_scaled model files that don't enable the fp8 matrix mult by default.
+* Fix stable cascade VAE issues with lowvram.
+* And more...
 
 Features/Updates News:
 * [Hunyuan I2V] Hunyuan Image2Video Day-1 Native support in ComfyUI https://blog.comfy.org/p/hunyuan-image2video-day-1-support
