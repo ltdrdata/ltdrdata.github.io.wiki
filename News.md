@@ -1,7 +1,7 @@
 <B>Keywords: clip vision, v0.3.26 </B>
 
 Issue News:
-* There is a compatibility bug with **Load CLIP Vision** in the latest **ComfyUI**, which is not the stable version. https://github.com/comfyanonymous/ComfyUI/issues/7278
+* [clip vision]There is a compatibility bug with **Load CLIP Vision** in the latest **ComfyUI**, which is not the stable version. https://github.com/comfyanonymous/ComfyUI/issues/7278
 
 ComfyUI v0.3.26 is released
 (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.26)
