@@ -1,15 +1,19 @@
-<B>Keywords: clip vision, v0.3.26 </B>
+<B>Keywords: v0.3.27 </B>
 
-Issue News:
-* [clip vision] There is a compatibility bug with **Load CLIP Vision** in the latest **ComfyUI**, which is not the stable version. https://github.com/comfyanonymous/ComfyUI/issues/7278
-
-ComfyUI v0.3.26 is released
-(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.26)
-* Support "fixed" HunyuanVideo i2v model (actually a model with a different architecture from the original released version).
-* Use fp16 as the default compute dtype for the WAN 2.1 models.
-* Support fp8_scaled model files that don't enable the fp8 matrix mult by default.
-* Fix stable cascade VAE issues with lowvram.
-* And more...
+ComfyUI v0.3.27 is released
+(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.27)
+* Support the **Hunyuan3Dv2** model.
+* Support **Wan Control Loras**.
+* Make the **SkipLayerGuidanceDIT** node work on WAN.
+* ltxv: relax frame_idx divisibility for single frames. by @kvochko in #7146
+* Add **ER-SDE sampler** by @chaObserv in #7187
+* Add **--use-flash-attention** flag. by @FeepingCreature in #7223
+* Add backend primitive nodes by @huchenlei in #7328
+* Native **LotusD** Implementation by @thot-experiment in #7125
+* support output normal and lineart once by @jtydhr88 in #7290
 
 Features/Updates News:
+* -
+
+Issue News:
 * -
