@@ -1,4 +1,8 @@
-<B>Keywords: v0.3.27 </B>
+<B>Keywords: ComfyUI-Manager, v0.3.27 </B>
+
+**Announcement**
+ComfyUI-Manager Joins Comfy-Org!!!
+https://blog.comfy.org/p/comfyui-manager-joins-comfy-org
 
 ComfyUI v0.3.27 is released
 (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.27)
