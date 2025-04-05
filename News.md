@@ -1,4 +1,4 @@
-<B>Keywords: ComfyUI-Manager, v0.3.27 </B>
+<B>Keywords: hi3dgen, ComfyUI-Manager, v0.3.27 </B>
 
 ***
 
@@ -10,6 +10,9 @@ https://blog.comfy.org/p/comfyui-manager-joins-comfy-org
 
 
 ***
+
+Issue News:
+* [hi3dgen] If [Stable-X/ComfyUI-Hi3DGen](https://github.com/Stable-X/ComfyUI-Hi3DGen) is installed and the sageattention package is also installed, it can cause issues in certain operations such as FLUX VAEDecode.
 
 ComfyUI v0.3.27 is released
 (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.27)
@@ -24,7 +27,4 @@ ComfyUI v0.3.27 is released
 * support output normal and lineart once by @jtydhr88 in #7290
 
 Features/Updates News:
-* -
-
-Issue News:
 * -
