@@ -1,23 +1,32 @@
-<B>Keywords: v0.3.29, easyuse, hi3dgen</B>
+<B>Keywords: v0.3.30</B>
 
 ***
-
-ComfyUI v0.3.29 is released
-(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.29)
-* Support for HiDream models
-* Support for Wan 2.1 First Frame Last Frame model.
-* Support for Wan Fun control and inpaint models.
-* Handle PNG-8 indexed transparency in LoadImage node by @christian-byrne in #7539
-* Add CublasOps support by @catboxanon in #7574
-* Add SEEDS (stage 2 & 3 DP) sampler by @chaObserv in #7580
-* add OptimalSteps by @bebebe666 in #7584
-* And many more...
-
+ComfyUI v0.3.30 is released
+(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.30)
+* Add FreSca node by @bvhari
+* add support to output camera state by @jtydhr88
+* Add wanfun template workflows. by @robinjhuang
+* Hidream: Allow loading hidream text encoders in CLIPLoader and DualCLIPLoader by @power88
+* CLIPTextEncodeHiDream. by @comfyanonymous
+* Support for WAN VACE preview model. by @comfyanonymous
+* Add strength control for vace. by @comfyanonymous
+* Unified Weight Adapter system for better maintainability and future feature of Lora system by @KohakuBlueleaf
+* Fix issue with WAN VACE implementation. by @comfyanonymous
+* Add OFT/BOFT algorithm in weight adapter by @KohakuBlueleaf
+* upstream MaskPreview from ComfyUI_essentials by @jtydhr88
+* Correct DoRA implementation with backward compatibility by @KohakuBlueleaf
+* Add option for using fp8_e8m0fnu for model weights. by @comfyanonymous
+* Replace aom-av1 with svt-av1 for saving webm videos, use preset 6 + yuv420p10le pixel format by @alexheretic
+* fp16 accumulation can now be enabled on the stable package. by @comfyanonymous
+* Add support for API Nodes in ComfyUI. by @robinjhuang
+* implement multi image prompting for gpt-image-1 and fix transparency in outputs by @thot-experiment
+* throw away alpha channel in clip vision preprocessor by @thot-experiment
+* Switch LTXVPreprocess to libx264 by @comfyanonymous
+* And many more ...
 ***
 
 Issue News:
-* [easyuse] An issue has been reported where closing the tab while using [ComfyUI-Easy-Use](https://github.com/yolain/ComfyUI-Easy-Use) node pack interrupts the running workflow.
-* [hi3dgen] If [Stable-X/ComfyUI-Hi3DGen](https://github.com/Stable-X/ComfyUI-Hi3DGen) is installed and the sageattention package is also installed, it can cause issues in certain operations such as FLUX VAEDecode.
+* -
 
 Features/Updates News:
 * -
