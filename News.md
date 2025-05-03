@@ -1,27 +1,27 @@
-<B>Keywords: v0.3.30</B>
+<B>Keywords: v0.3.31</B>
 
 ***
-ComfyUI v0.3.30 is released
-(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.30)
-* Add FreSca node by @bvhari
-* add support to output camera state by @jtydhr88
-* Add wanfun template workflows. by @robinjhuang
-* Hidream: Allow loading hidream text encoders in CLIPLoader and DualCLIPLoader by @power88
-* CLIPTextEncodeHiDream. by @comfyanonymous
-* Support for WAN VACE preview model. by @comfyanonymous
-* Add strength control for vace. by @comfyanonymous
-* Unified Weight Adapter system for better maintainability and future feature of Lora system by @KohakuBlueleaf
-* Fix issue with WAN VACE implementation. by @comfyanonymous
-* Add OFT/BOFT algorithm in weight adapter by @KohakuBlueleaf
-* upstream MaskPreview from ComfyUI_essentials by @jtydhr88
-* Correct DoRA implementation with backward compatibility by @KohakuBlueleaf
-* Add option for using fp8_e8m0fnu for model weights. by @comfyanonymous
-* Replace aom-av1 with svt-av1 for saving webm videos, use preset 6 + yuv420p10le pixel format by @alexheretic
-* fp16 accumulation can now be enabled on the stable package. by @comfyanonymous
-* Add support for API Nodes in ComfyUI. by @robinjhuang
-* implement multi image prompting for gpt-image-1 and fix transparency in outputs by @thot-experiment
-* throw away alpha channel in clip vision preprocessor by @thot-experiment
-* Switch LTXVPreprocess to libx264 by @comfyanonymous
+ComfyUI v0.3.31 is released
+(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.31)
+* Add a T5TokenizerOptions node to set options for the T5 tokenizer. by @comfyanonymous
+* Add experimental --async-offload lowvram weight offloading. by @comfyanonymous
+* Make loras work with --async-offload by @comfyanonymous
+* Prevent custom nodes from hooking certain functions. by @comfyanonymous
+* Use stream for casting if enabled. by @comfyanonymous
+* Add /api/v2/userdata endpoint by @benceruleanlu
+* ltxv: add strength parameter to conditioning. by @kvochko
+* Save V-Pred ZSNR metadata in CheckpointSave by @pamparamm
+* ltxv: overwrite existing mask on conditioned frame. by @kvochko
+* CFG++ for gradient estimation sampler by @chaObserv
+* Add moderation level option to OpenAIGPTImage1 by @yoland68
+* Support HiDream E1 model. by @comfyanonymous
+* Add support for VIDEO as a built-in type by @guill
+* Per device stream counters for async offload. by @comfyanonymous
+* Support for Chroma - Flux1 Schnell distilled with CFG by @silveroxides
+* Switch ltxv to use the pytorch RMSNorm. by @comfyanonymous
+* Make clipsave work with more TE models. by @comfyanonymous
+* Add node to extend sigmas by @catboxanon
+* upstream Preview Any from rgthree-comfy by @jtydhr88
 * And many more ...
 ***
 
