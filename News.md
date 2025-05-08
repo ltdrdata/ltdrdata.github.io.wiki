@@ -1,15 +1,18 @@
-<B>Keywords: v0.3.32</B>
+<B>Keywords: v0.3.33</B>
 
 ***
-ComfyUI v0.3.32 is released
-(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.32)
-* More API nodes by @Kosinkadink
-* Add a way to disable api nodes: --disable-api-nodes by @comfyanonymous
-* Switch mochi and wan modes to use pytorch RMSNorm. by @comfyanonymous
-* Change cosmos and hydit models to use the native RMSNorm. by @comfyanonymous
-* Change lumina to native RMSNorm. by @comfyanonymous
-* Support saving Comfy VIDEO type to buffer by @christian-byrne
-* Fix: Error creating video when sliced audio tensor chunks are non-c-contiguous by @christian-byrne
+ComfyUI v0.3.33 is released
+(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.33)
+* Change chroma to use Flux shift. by @comfyanonymous
+* Better mem estimation for the LTXV 13B model. by @comfyanonymous
+* Initial ACE-Step model implementation. by @comfyanonymous
+* Refuse to load api nodes on old pyav version. by @comfyanonymous
+* Experimental lyrics strength for ACE. by @comfyanonymous
+* Detection code to make ltxv models without config work. by @comfyanonymous
+* Make torchaudio not a hard requirement. by @comfyanonymous
+* Adjust memory estimation code for ACE VAE. by @comfyanonymous
+* Make japanese hiragana and katakana characters work with ACE. by @comfyanonymous
+* Make ACE VAE tiling work. by @comfyanonymous
 ***
 
 Issue News:
