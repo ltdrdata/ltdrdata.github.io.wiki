@@ -1,18 +1,19 @@
-<B>Keywords: v0.3.33</B>
+<B>Keywords: v0.3.34</B>
 
 ***
-ComfyUI v0.3.33 is released
-(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.33)
-* Change chroma to use Flux shift. by @comfyanonymous
-* Better mem estimation for the LTXV 13B model. by @comfyanonymous
-* Initial ACE-Step model implementation. by @comfyanonymous
-* Refuse to load api nodes on old pyav version. by @comfyanonymous
-* Experimental lyrics strength for ACE. by @comfyanonymous
-* Detection code to make ltxv models without config work. by @comfyanonymous
-* Make torchaudio not a hard requirement. by @comfyanonymous
-* Adjust memory estimation code for ACE VAE. by @comfyanonymous
-* Make japanese hiragana and katakana characters work with ACE. by @comfyanonymous
-* Make ACE VAE tiling work. by @comfyanonymous
+ComfyUI v0.3.34 is released
+(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.34)
+* Add --mmap-torch-files to enable use of mmap when loading ckpt/pt by @comfyanonymous
+* move SVG to core by @thot-experiment
+* Use normal ComfyUI attention in ACE-Steps model by @blepping
+* Update node tooltips and validation by @christian-byrne
+* Fix res_multistep_ancestral and res_multistep_ancestral_cfg_pp sampler by @pamparamm
+* Fix issue with fp8 ops on some models. by @comfyanonymous
+* Add method to stream text to node UI by @christian-byrne
+* Add support for Comfy API keys by @christian-byrne
+* ACE VAE works in fp16. by @comfyanonymous
+* Remove extraneous aspect_ratio field from Kling I2V by @christian-byrne
+* Fix torch warning about deprecated function. by @comfyanonymous
 ***
 
 Issue News:
