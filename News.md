@@ -1,19 +1,17 @@
-<B>Keywords: v0.3.34</B>
+<B>Keywords: v0.3.36</B>
 
 ***
-ComfyUI v0.3.34 is released
-(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.34)
-* Add --mmap-torch-files to enable use of mmap when loading ckpt/pt by @comfyanonymous
-* move SVG to core by @thot-experiment
-* Use normal ComfyUI attention in ACE-Steps model by @blepping
-* Update node tooltips and validation by @christian-byrne
-* Fix res_multistep_ancestral and res_multistep_ancestral_cfg_pp sampler by @pamparamm
-* Fix issue with fp8 ops on some models. by @comfyanonymous
-* Add method to stream text to node UI by @christian-byrne
-* Add support for Comfy API keys by @christian-byrne
-* ACE VAE works in fp16. by @comfyanonymous
-* Remove extraneous aspect_ratio field from Kling I2V by @christian-byrne
-* Fix torch warning about deprecated function. by @comfyanonymous
+ComfyUI v0.3.36 is released
+(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.36)
+* Make torch.compile LoRA/key-compatible by @Kosinkadink
+* Code Optimization and Issues Fixes in ComfyUI server by @programming-pupil
+* Improve performance with large number of queued prompts by @miabrahams
+* Add append feature to conditioning_set_values by @comfyanonymous
+* Make VACE conditionings stackable. by @comfyanonymous
+* Remove blocking call from timestep embedding of Chroma by @drhead
+* Add argument to explicitly enable fp8 compute support. by @comfyanonymous
+* Better error if sageattention is installed but a dependency is missing. by @comfyanonymous
+* And more...
 ***
 
 Issue News:
