@@ -9,7 +9,7 @@ ComfyUI v0.3.39 is released
 ***
 
 Issue News:
-* Due to the retirement of the original author of the 'WAS Node Suite', it has been replaced with a forked version by ltdrdata to reduce confusion among existing users. To prevent conflicts, please remove the existing 'WAS Node Suite' and reinstall it as 'WAS Node Suite (Revised)'.
+* Due to the retirement of the original author of the 'WAS Node Suite', it has been replaced with a forked version by ltdrdata to reduce confusion among existing users. To prevent conflicts, please remove the existing 'WAS Node Suite' and reinstall it as 'WAS Node Suite (Revised)'. https://github.com/ltdrdata/was-node-suite-comfyui
 
 Features/Updates News:
 * -
