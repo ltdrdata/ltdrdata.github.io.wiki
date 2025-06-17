@@ -1,22 +1,35 @@
-<B>Keywords: v0.3.40</B>
+<B>Keywords: v0.3.41</B>
 
 ***
-ComfyUI v0.3.40 is released
-(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.40)
-* Cleanup BFL API nodes for Kontext [pro] and [max] by @Kosinkadink
-* Add node for regex replace(sub) operation by @JettHu
-* fix: custom comfy-api-base works with subpath by @BennyKok
-* use fused multiply-add pointwise ops in chroma by @drhead
-* [feat] Add ImageStitch node for concatenating images by @christian-byrne
-* Add Help Menu in NodeLibrarySidebarTab by @benceruleanlu
-* Update fix for potential XSS on /view by @jessegonyou
-* [feat] Add GetImageSize node by @christian-byrne
-* Add batch to GetImageSize node. by @comfyanonymous
-* And more ...
+ComfyUI v0.3.41 is released
+(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.41)
+* Let chroma TE work on regular flux. by @comfyanonymous
+* chore: add badge and link to social network Twitter by @Olexandr88
+* Enable fp8 ops by default on gfx1201 by @comfyanonymous
+* Enable AMD fp8 and pytorch attention on some GPUs. by @comfyanonymous
+* Apple most likely is never fixing the fp16 attention bug. by @comfyanonymous
+* Fix black images on some flux models in fp16. by @comfyanonymous
+* Fix mistake in last commit. by @comfyanonymous
+* auto register web folder from pyproject by @jtydhr88
+* Add support for sqlite database by @pythongosssss
+* Allow specifying any frontend semver suffixes by @webfiltered
+* Auto register web folder by @jtydhr88
+* Fix Kontext aspect ratio only works as widget by @christian-byrne
+* Support cosmos predict2 text to image 2B and 14B models. by @comfyanonymous
+* Add cosmos_rflow option to ModelSamplingContinuousEDM node. by @comfyanonymous
+* LoRA Trainer: LoRA training node in weight adapter scheme by @KohakuBlueleaf
+* Generalize SEEDS samplers for RF by @chaObserv
+* Support Cosmos predict2 image to video models. by @comfyanonymous
+* SaveLora now saves in the same filename format as all the other nodes. by @comfyanonymous
+* Add correct eps to ltxv rmsnorm. by @comfyanonymous
+* Allow setting min_length with tokenizer_data. by @comfyanonymous
+* Multistep DPM++ SDE samplers for RF by @chaObserv
+* And more...
+
 ***
 
 Issue News:
-* Due to the retirement of the original author of the 'WAS Node Suite', it has been replaced with a forked version by ltdrdata to reduce confusion among existing users. To prevent conflicts, please remove the existing 'WAS Node Suite' and reinstall it as 'WAS Node Suite (Revised)'. https://github.com/ltdrdata/was-node-suite-comfyui
+* -
 
 Features/Updates News:
 * -
