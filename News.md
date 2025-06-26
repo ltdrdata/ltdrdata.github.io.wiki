@@ -1,31 +1,21 @@
-<B>Keywords: v0.3.41</B>
+<B>Keywords: v0.3.42</B>
 
 ***
-ComfyUI v0.3.41 is released
-(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.41)
-* Let chroma TE work on regular flux. by @comfyanonymous
-* chore: add badge and link to social network Twitter by @Olexandr88
-* Enable fp8 ops by default on gfx1201 by @comfyanonymous
-* Enable AMD fp8 and pytorch attention on some GPUs. by @comfyanonymous
-* Apple most likely is never fixing the fp16 attention bug. by @comfyanonymous
-* Fix black images on some flux models in fp16. by @comfyanonymous
-* Fix mistake in last commit. by @comfyanonymous
-* auto register web folder from pyproject by @jtydhr88
-* Add support for sqlite database by @pythongosssss
-* Allow specifying any frontend semver suffixes by @webfiltered
-* Auto register web folder by @jtydhr88
-* Fix Kontext aspect ratio only works as widget by @christian-byrne
-* Support cosmos predict2 text to image 2B and 14B models. by @comfyanonymous
-* Add cosmos_rflow option to ModelSamplingContinuousEDM node. by @comfyanonymous
-* LoRA Trainer: LoRA training node in weight adapter scheme by @KohakuBlueleaf
-* Generalize SEEDS samplers for RF by @chaObserv
-* Support Cosmos predict2 image to video models. by @comfyanonymous
-* SaveLora now saves in the same filename format as all the other nodes. by @comfyanonymous
-* Add correct eps to ltxv rmsnorm. by @comfyanonymous
-* Allow setting min_length with tokenizer_data. by @comfyanonymous
-* Multistep DPM++ SDE samplers for RF by @chaObserv
-* And more...
+ComfyUI v0.3.42 is released
+(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.42)
+Major new things in this release are the [Flux Kontext](https://comfyanonymous.github.io/ComfyUI_examples/flux/#flux-kontext-image-editing-model) and [Omnigen2](https://comfyanonymous.github.io/ComfyUI_examples/omnigen/) image editing models.
 
+* Show a better error when the workflow OOMs. by @comfyanonymous
+* Make flux controlnet work with sd3 text enc. by @comfyanonymous
+* Fix exception when using a noise mask with cosmos predict2. by @comfyanonymous
+* Allow padding in ImageStitch node to be white. by @comfyanonymous
+* Resize and pad image node. by @comfyanonymous
+* Cosmos predict2 model merging nodes. by @comfyanonymous
+* Singlestep DPM++ SDE for RF by @chaObserv
+* unet -> diffusion model by @comfyanonymous
+* Omnigen2 model implementation. by @comfyanonymous
+* Support Flux Kontext Dev model. by @comfyanonymous
+* And more...
 ***
 
 Issue News:
