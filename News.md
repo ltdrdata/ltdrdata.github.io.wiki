@@ -1,7 +1,8 @@
-<B>Keywords: v0.3.42</B>
+<B>Keywords: v0.3.43</B>
 
 ***
-ComfyUI v0.3.42 is released
+ComfyUI v0.3.43 is released
+(https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.43)
 (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.42)
 Major new things in this release are the [Flux Kontext](https://comfyanonymous.github.io/ComfyUI_examples/flux/#flux-kontext-image-editing-model) and [Omnigen2](https://comfyanonymous.github.io/ComfyUI_examples/omnigen/) image editing models.
 
