@@ -1,4 +1,4 @@
-<B>Keywords: v0.3.44</B>
+<B>Keywords: execution fail, v0.3.44</B>
 
 ***
 ComfyUI v0.3.44 is released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.44)
@@ -23,7 +23,7 @@ Major new things in this release are the [Flux Kontext](https://comfyanonymous.g
 ***
 
 Issue News:
-* -
+* [execution fail] There is an issue where installing the `comfyui-resharpen` node prevents workflows from running.
 
 Features/Updates News:
 * -
