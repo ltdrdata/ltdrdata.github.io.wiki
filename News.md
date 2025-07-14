@@ -23,7 +23,7 @@ Major new things in this release are the [Flux Kontext](https://comfyanonymous.g
 ***
 
 Issue News:
-* [execution fail] There is an issue where installing the `comfyui-resharpen` node prevents workflows from running.
+* [execution fail] There is an issue where installing the `comfyui-resharpen` node prevents workflows from running. https://github.com/Haoming02/comfyui-resharpen/issues/10
 
 Features/Updates News:
 * -
