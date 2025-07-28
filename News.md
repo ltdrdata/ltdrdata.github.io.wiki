@@ -1,21 +1,20 @@
-<B>Keywords: v0.3.35, execution fail</B>
+<B>Keywords: v0.3.46, WAN 2.2</B>
 
 ***
-ComfyUI v0.3.45 is released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.45)
+ComfyUI v0.3.46 is released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.46)
 
-* Add reconstructed SA-Solver sampler by @chaObserv
-* Support Multi Image-Caption dataset in lora training node by @KohakuBlueleaf
-* Support for async node functions by @guill
-* Fix MaskComposite error when destination has 2 dimensions by @bman654
-* Add attempt to work around the safetensors mmap issue. by @comfyanonymous
-* LTXV VAE decoder: switch default padding mode by @harelc
-* Experimental CFGNorm node. by @comfyanonymous
-* Add SamplingPercentToSigma node by @chaObserv
-* And many more...
+* Wan 2.2 support. by @comfyanonymous
+* Enable pytorch attention by default for gfx1201 on torch 2.8 by @comfyanonymous
+* Separate denoised and noise estimation in Euler CFG++ by @chaObserv
+* [Training Node] algo support, grad acc, optional grad ckpt by @KohakuBlueleaf
+* Support Iluvatar CoreX by @honglyua-il
+* Add WAN ATI support by @ecfairle
+* Update negative prompt for Moonvalley nodes by @Thor-ATX
+* Add Moonvalley Marey V2V node with updated input validation by @christian-byrne
+
 ***
 
 Issue News:
-* [Execution Failed] Installing the 'comfyui-resharpen' and 'comfyui-diffusion-cg' nodepacks caused an issue that prevented workflows from running. Please update them to the latest version.
-
-Features/Updates News:
 * -
+Features/Updates News:
+* [WAN 2.2] Wan2.2 Day-0 Support in ComfyUI https://blog.comfy.org/p/wan22-day-0-support-in-comfyui
