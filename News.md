@@ -1,22 +1,16 @@
 <B>Keywords: v0.3.47, WAN 2.2</B>
 
 ***
-ComfyUI v0.3.46-v0.3.47 is released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.46
-https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.47)
+ComfyUI v0.3.48 is released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.48)
 
-v0.3.47
-* Extra reserved vram on large cards on windows. by @comfyanonymous in #9093
-* Make wan2.2 5B i2v take a lot less memory. by @comfyanonymous in #9102
-
-v0.3.46
-* Wan 2.2 support. by @comfyanonymous
-* Enable pytorch attention by default for gfx1201 on torch 2.8 by @comfyanonymous
-* Separate denoised and noise estimation in Euler CFG++ by @chaObserv
-* [Training Node] algo support, grad acc, optional grad ckpt by @KohakuBlueleaf
-* Support Iluvatar CoreX by @honglyua-il
-* Add WAN ATI support by @ecfairle
-* Update negative prompt for Moonvalley nodes by @Thor-ATX
-* Add Moonvalley Marey V2V node with updated input validation by @christian-byrne
+v0.3.48
+* ComfyAPI Core v0.0.2 by @guill
+* Small wan camera memory optimization. by @comfyanonymous
+* Replace manual x * sigmoid(x) with torch silu in VAE nonlinearity by @chaObserv
+* Add support for partial execution in backend by @guill
+* V3 Node Schema Definition - initial by @Kosinkadink
+* Fix WanFirstLastFrameToVideo node when no clip vision. by @comfyanonymous
+* Tiny wan vae optimizations. by @comfyanonymous
 * And more...
 
 ***
