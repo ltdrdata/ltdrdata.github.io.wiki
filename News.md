@@ -1,4 +1,4 @@
-<B>Keywords: v0.3.47, WAN 2.2</B>
+<B>Keywords: v0.3.48, WAN 2.2</B>
 
 ***
 ComfyUI v0.3.48 is released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.48)
