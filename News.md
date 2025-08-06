@@ -1,7 +1,15 @@
-<B>Keywords: v0.3.48, WAN 2.2</B>
+<B>Keywords: v0.3.49, WAN 2.2</B>
 
 ***
-ComfyUI v0.3.48 is released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.48)
+ComfyUI v0.3.48-v0.3.49 is released (
+https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.49
+https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.48)
+
+v0.3.49
+* Initial support for qwen image model. by @comfyanonymous
+* Add Veo3 video generation node with audio support by @christian-byrne
+* Various device mismatch errors are fixed
+* And many more..
 
 v0.3.48
 * ComfyAPI Core v0.0.2 by @guill
