@@ -1,30 +1,17 @@
-<B>Keywords: v0.3.52</B>
+<B>Keywords: v0.3.54</B>
 
 ***
-ComfyUI v0.3.52 is released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.52, https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.51)
+ComfyUI v0.3.54 is released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.54, https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.53)
 
-v0.3.52
-* Add that qwen edit model is supported to readme. by @comfyanonymous
-* Support for Qwen Diffsynth Controlnets canny and depth. by @comfyanonymous
-* Support diffsynth inpaint controlnet/model patch. by @comfyanonymous
-* Support InstantX Qwen controlnet. by @comfyanonymous
-* Add elementwise fusions by @contentis
-* Implement EasyCache and Invent LazyCache by @Kosinkadink
-* Fix Conditioning masks on 3d latents. by @comfyanonymous
-* And more...
-
-v0.3.51 Qwen Image Edit model
-* Added context window support to core sampling code by @Kosinkadink
-* Make SLG nodes work on Qwen Image model. by @comfyanonymous
-* Add FluxKontextMultiReferenceLatentMethod node. by @comfyanonymous
-* Implement wan2.2 camera model. by @comfyanonymous
-* record audio node by @jtydhr88
-* P2 of qwen edit model. by @comfyanonymous
-* api_nodes: add kling-v2-1 and v2-1-master by @bigcat88
-* api_nodes: add MinimaxHailuoVideoNode node by @bigcat88
-* api_nodes: add GPT-5 series models by @bigcat88
-* api_nodes: release version of google's models by @bigcat88
-* feat(api-nodes): add Vidu Video nodes by @bigcat88
+* Fix EasyCache/LazyCache crash when tensor shape/dtype/device changes during sampling by @blepping
+* Add models/audio_encoders directory. by @comfyanonymous
+* Implement wav2vec2 as an audio encoder model. by @comfyanonymous
+* Make AudioEncoderOutput usable in v3 node schema. by @comfyanonymous
+* Adding Google Gemini Image API node by @Kosinkadink
+* Negative audio in s2v should be zeros. by @comfyanonymous
+* Fixes to make controlnet type models work on qwen edit and kontext. by @comfyanonymous
+* Add DPM++ 2M SDE Heun (RES) sampler by @Balladie
+* Add a LatentConcat node. by @comfyanonymous
 * And more...
 ***
 
