@@ -1,9 +1,12 @@
-<B>Keywords: manager, v0.3.75</B>
+<B>Keywords: manager, v0.3.75, FLUX.2</B>
 
 ***
 
 Issue News:
 * [manager] When updating ComfyUI using the “Update: ComfyUI Stable Version” mode, an issue that prevented ComfyUI’s dependencies from updating automatically has now been fixed.
+
+Features/Updates News:
+* [FLUX.2] ComfyUI supports FLUX.2
 
 ***
 ComfyUI v0.3.75 is released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.75, https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.3.72)
@@ -22,5 +25,3 @@ v0.3.72
 * [API Nodes] add Flux.2 Pro node by @bigcat88
 * And more ...
 
-Features/Updates News:
-* -
