@@ -1,4 +1,4 @@
-<B>Keywords: live preview</B>
+<B>Keywords: live preview, v0.5.1</B>
 
 ***
 
