@@ -7,7 +7,7 @@ Issue News:
 * [security] A critical security patch related to ComfyUI-Manager has been released. Please update both ComfyUI-Manager and ComfyUI to the latest versions. https://github.com/Comfy-Org/ComfyUI-Manager/blob/main/docs/en/v3.38-userdata-security-migration.md
 
 Features/Updates News:
-* 
+* -
 
 ***
 ComfyUI v0.5.1 is released (https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.5.1,
